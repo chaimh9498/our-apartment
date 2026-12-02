@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1794409800000,
+      "tag": "0000_real_apartment",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1794439200000,
+      "tag": "0001_apartment_loans",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1794916800000,
+      "tag": "0002_push_notifications",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1794918600000,
+      "tag": "0003_match_resident_emails",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1795014900000,
+      "tag": "0004_loan_payment_credits",
+      "breakpoints": true
+    }
+  ]
+}
