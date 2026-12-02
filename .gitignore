@@ -1,3 +1,6 @@
 dist/
 outputs/
 .sites-runtime/
+node_modules/
+.wrangler/
+.dev.vars
