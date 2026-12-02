@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "our-apartment",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-02",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "our-apartment-db",
+      "database_id": "3184fa63-b902-4f0b-8876-beb425fde321",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "our-apartment-receipts"
+    }
+  ],
+  "triggers": {
+    "crons": ["15 5 * * *"]
+  }
+}
